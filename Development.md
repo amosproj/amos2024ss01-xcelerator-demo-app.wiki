@@ -16,18 +16,23 @@ Each commit message consists of a **header**, a **body** and a **footer**:
 - The body should include the motivation for the change and contrast this with previous behavior.
 - The footer should contain a reference to an issue if any.
 
+Make sure to sign-off on your commits as your work using the option ```-–signoff```
+
+
 ### Commit Example
 ```
 refactor(backend): Refactored main.go and documented code
 
-The logic in GiveawayController was improved via the Command Design Pattern 
+The logic in the Controller was improved via the Command Design Pattern 
 
 #1, #2, #3 
+
+Signed-off-by: Random J Developer <random@developer.example.org>
 ```
 
 If you're using the command line, you can add additional "-m" options, in order to create a space between header, body and footer:
 ```console
-$ git commit -m "refactor(backend): Refactored main.go and documented code" -m "The logic in GiveawayController was improved via the Command Design Pattern " -m "#1, #2, #3 "
+$ git commit -m "refactor(backend): Refactored main.go and documented code" -m "The logic in the Controller was improved via the Command Design Pattern " -m "#1, #2, #3" --signoff
 ```
 
 ### Commit Types
