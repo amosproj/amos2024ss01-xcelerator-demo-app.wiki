@@ -44,6 +44,16 @@ $ git commit -m "refactor(backend): Refactored main.go and documented code" -m "
 - **test:** Adding missing tests or correcting existing tests
 - **perf:** A code change that improves performance
 
+### Branches
+
+When opening a new branch, please use the following notation: 
+
+```
+feat/xd-<issue-number>
+```
+
+Example: ```feat/xd-14```
+
 ### Further information
 For further information, please read the <a href="https://www.conventionalcommits.org/en/v1.0.0/">Conventional Commits Specification</a> and [Angular guidelines](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)
 
