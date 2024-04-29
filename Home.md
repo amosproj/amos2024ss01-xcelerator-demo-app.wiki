@@ -1,1 +1,3 @@
-Welcome to the amos2024ss01-xcelerator-demo-app wiki!
+# What is Xcelerator?
+
+# Why Xcelerator?
