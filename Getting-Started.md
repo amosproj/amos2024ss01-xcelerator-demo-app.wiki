@@ -1,15 +1,14 @@
 # Prerequestries
 
+We recommend installing the [NX-Console Extension](https://nx.dev/getting-started/editor-setup). It allows you to easily navigate through all the commands in our project so you don't have to memorize all the commands or search through the docs. It can also generate a 
+
+In order to send HTTP-Requests, we recommend using tools such as [Postman](https://www.postman.com/) or [Thunder Client](https://www.thunderclient.com/)
+
 # General
 
 To install the dependencies, run:
 ```
 pnpm install
-```
-
-To start the postgres database, run
-```
-docker-compose up
 ```
 
 # Running tasks
@@ -34,22 +33,58 @@ npx nx run-many -t <target1> <target2> -p <proj1> <proj2>
 
 Targets can be defined in the `package.json` or `projects.json`. Learn more [in the docs](https://nx.dev/features/run-tasks).
 
-For example, if you want to run the static code analysis for the backend, run
-```
-npx nx run backend:lint
-```
-
 # Frontend
 
+### Development Server
 To start the development server, run
 ```
 npx nx serve frontend
 ```
 
+### Static Code Analysis
+We use [ESLint](https://eslint.org/). It will print any issues it finds, or nothing at all if your code is clean.
+To run the static code analysis for the backend, run
+```
+npx nx run frontend:lint
+```
+
+### Test
+To run frontend tests, run
+```
+nx run frontend:test
+```
+
+### Build
 The build artifacts are stored in the output directory (e.g. ```dist/``` or ```build/```), ready to be deployed. To build the application, run
 ```
-npx nx build frontend
+nx run frontend:build
 ``` 
+
+# Backend
+
+To start the postgres database, run
+```
+docker-compose up
+```
+
+### Static Code Analysis
+We use [ESLint](https://eslint.org/). It will print any issues it finds, or nothing at all if your code is clean.
+To run the static code analysis for the backend, run
+```
+npx nx run backend:lint
+```
+
+### Build
+To build the backend, run
+```
+npx nx run backend:build
+```
+
+### Test
+To test the backend, run
+```
+npx nx run backend:test
+```
 
 # Project Graph
 
