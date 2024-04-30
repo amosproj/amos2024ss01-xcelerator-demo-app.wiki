@@ -12,19 +12,7 @@ To start the postgres database, run
 docker-compose up
 ```
 
-# Frontend
-
-To start the development server, run
-```
-npx nx serve frontend
-```
-
-The build artifacts are stored in the output directory (e.g. ```dist/``` or ```build/```), ready to be deployed. To build the application, run
-```
-npx nx build frontend
-``` 
-
-### Running tasks
+# Running tasks
 
 To execute tasks with Nx use the following syntax:
 
@@ -45,6 +33,19 @@ npx nx run-many -t <target1> <target2> -p <proj1> <proj2>
 ```
 
 Targets can be defined in the `package.json` or `projects.json`. Learn more [in the docs](https://nx.dev/features/run-tasks).
+
+# Frontend
+
+To start the development server, run
+```
+npx nx serve frontend
+```
+
+The build artifacts are stored in the output directory (e.g. ```dist/``` or ```build/```), ready to be deployed. To build the application, run
+```
+npx nx build frontend
+``` 
+
 
 # Project Graph
 
