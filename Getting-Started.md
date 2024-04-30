@@ -34,6 +34,11 @@ npx nx run-many -t <target1> <target2> -p <proj1> <proj2>
 
 Targets can be defined in the `package.json` or `projects.json`. Learn more [in the docs](https://nx.dev/features/run-tasks).
 
+For example, if you want to run the static code analysis for the backend, run
+```
+npx nx run backend:lint
+```
+
 # Frontend
 
 To start the development server, run
@@ -45,7 +50,6 @@ The build artifacts are stored in the output directory (e.g. ```dist/``` or ```b
 ```
 npx nx build frontend
 ``` 
-
 
 # Project Graph
 
