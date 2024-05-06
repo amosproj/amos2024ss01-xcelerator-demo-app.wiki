@@ -4,6 +4,8 @@ We recommend installing the [NX-Console Extension](https://nx.dev/getting-starte
 
 In order to send HTTP-Requests, we recommend using tools such as [Postman](https://www.postman.com/) or [Thunder Client](https://www.thunderclient.com/)
 
+Please make sure that [Node.js](https://nodejs.org/) (version >= 16) is installed on your operating system.
+
 # General
 
 To install the dependencies, run:
