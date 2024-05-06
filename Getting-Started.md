@@ -77,9 +77,25 @@ npx nx run backend:lint
 ```
 
 ### Build
-To build the backend, run
+To build the backend application, run
 ```
 npx nx run backend:build
+```
+
+### Serve
+To build and execute the backend application, run
+```
+nx run backend:serve
+```
+
+### Preview
+```
+nx run backend:serve
+```
+
+### Serve-Static
+```
+nx run backend:serve-static
 ```
 
 ### Test
