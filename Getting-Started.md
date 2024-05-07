@@ -13,6 +13,20 @@ To install the dependencies, run:
 pnpm install
 ```
 
+if it fails because the wrong version of pnpm is installed then
+start cmd as admin and run the following commands:
+```
+corepack enable
+corepack prepare pnpm@8.15.1 --activate
+```
+
+if it still fails probably because of using windows change the following line in package.json:
+```
+"prepare": "if [[ $NODE_ENVIRONMENT != "production" ]]; then husky install; fi",
+// change it to
+"prepare": "husky install",
+```
+
 # Running tasks
 
 To execute tasks with Nx use the following syntax:
