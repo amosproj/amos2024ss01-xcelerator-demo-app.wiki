@@ -55,17 +55,28 @@ To make eslint automatically fix issues, run
 npx nx run frontend:lint -- --fix
 ```
 
-### Test
-To run frontend tests, run
-```
-nx run frontend:test
-```
-
 ### Build
 The build artifacts are stored in the output directory (e.g. ```dist/``` or ```build/```), ready to be deployed. To build the application, run
 ```
-nx run frontend:build
+npx nx run frontend:build
 ``` 
+
+### Test
+To run frontend tests, run
+```
+npx nx run frontend:test
+```
+
+### Serve
+```
+npx run frontend:serve
+``` 
+
+
+### extract-i18n
+```
+npx nx run frontend:extract-i18n
+```
 
 # Backend
 
@@ -95,17 +106,17 @@ npx nx run backend:build
 ### Serve
 To build and execute the backend application, run
 ```
-nx run backend:serve
+npx nx run backend:serve
 ```
 
 ### Preview
 ```
-nx run backend:serve
+npx nx run backend:serve
 ```
 
 ### Serve-Static
 ```
-nx run backend:serve-static
+npx nx run backend:serve-static
 ```
 
 ### Test
