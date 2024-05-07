@@ -20,7 +20,7 @@ corepack enable
 corepack prepare pnpm@8.15.1 --activate
 ```
 
-if it still fails probably because of using windows change the following line in package.json:
+if it still fails (probably because of windows) change the following line in package.json:
 ```
 "prepare": "if [[ $NODE_ENVIRONMENT != "production" ]]; then husky install; fi",
 // change it to
