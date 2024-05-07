@@ -50,6 +50,11 @@ To run the static code analysis for the backend, run
 npx nx run frontend:lint
 ```
 
+To make eslint automatically fix issues, run
+```
+npx nx run frontend:lint -- --fix
+```
+
 ### Test
 To run frontend tests, run
 ```
@@ -74,6 +79,11 @@ We use [ESLint](https://eslint.org/). It will print any issues it finds, or noth
 To run the static code analysis for the backend, run
 ```
 npx nx run backend:lint
+```
+
+To make eslint automatically fix issues, run
+```
+npx nx run backend:lint -- --fix
 ```
 
 ### Build
