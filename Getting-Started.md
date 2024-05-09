@@ -18,11 +18,11 @@ Please make sure that [Node.js](https://nodejs.org/) (version >= 16) is installe
 
 # General
 
+### Dependencies
 To install the dependencies, run:
 ```
 pnpm install
 ```
-
 In case you have the wrong version of pnpm installed you can start cmd as admin and run the following commands:
 ```
 corepack enable
@@ -34,6 +34,13 @@ Should it still fail (probably because of windows), try changing the following l
 "prepare": "if [[ $NODE_ENVIRONMENT != "production" ]]; then husky install; fi",
 // change it to
 "prepare": "husky install",
+```
+
+### Prettier
+To format all files in the current directory and its subdirectory , run
+
+```
+npx prettier . --write
 ```
 
 # Running tasks
