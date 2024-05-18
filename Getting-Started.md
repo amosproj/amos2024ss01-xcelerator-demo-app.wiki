@@ -154,6 +154,14 @@ To test the backend, run
 nx run backend:test
 ```
 
+### Inspecting the database 🕵️‍♂️
+
+If you want to inspect the database, you can use Prisma Studio. You can start it with the following command:
+
+```sh
+pnpx prisma studio
+```
+
 # Project Graph
 
 You can view a graph of the tasks in the workspace:
