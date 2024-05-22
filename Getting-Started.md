@@ -156,6 +156,13 @@ To test the backend, run
 nx run backend:test
 ```
 
+### Seeding the database 🌱
+
+If you want to seed the database with some initial data, you can use the following command:
+```
+pnpx prisma db seed
+```
+
 ### Inspecting the database 🕵️‍♂️
 
 If you want to inspect the database, you can use Prisma Studio. You can start it with the following command:
