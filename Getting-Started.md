@@ -12,6 +12,8 @@ We also recommend installing the [NX-Console Extension](https://nx.dev/getting-s
 ### Backend
 If you want to send HTTP-Requests, we recommend using tools such as [Postman](https://www.postman.com/) or [Thunder Client](https://www.thunderclient.com/)
 
+Make sure, you have set up the [Environment Variables](https://github.com/amosproj/amos2024ss01-xcelerator-demo-app/blob/develop/.env.example) under  ```apps/backend/.env``` in your local repository. Otherwise, you might get some error messages when executing the backend application. 
+
 ### Other
 
 Please make sure that [Node.js](https://nodejs.org/) (version >= 16) is installed on your operating system.
