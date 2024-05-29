@@ -14,3 +14,19 @@ execution regardless of industry. Siemens offers a wider range of developer tool
 # Where to get help
 
 - [Siemens iX Community](https://community.siemens.com/c/ix/30)
+
+# Credits
+
+The Team:
+
+Cecilia Betancourt Barrita	  
+Jonas Heisterberg   
+Maximilian Krug    
+Alexander Lorenz  
+Shahraz Nasir  
+Lama Rajjo   
+David Schmidt  
+Patrick Schmidt  
+Ingo Sternberg  
+Saša Bojanić  
+
