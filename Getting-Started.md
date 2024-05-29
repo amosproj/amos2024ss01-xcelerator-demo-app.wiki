@@ -158,9 +158,14 @@ nx run backend:test
 
 ### Seeding the database 🌱
 
-If you want to seed the database with some initial data, you can use the following command:
+If you want to seed the database with some initial data, you have to first generate the migrations:
 ```
-pnpx prisma db seed
+npx prisma migrate dev
+```
+
+After that you can run the actual seed script: 
+```
+npx ts-node prisma/seed.ts
 ```
 
 ### Inspecting the database 🕵️‍♂️
