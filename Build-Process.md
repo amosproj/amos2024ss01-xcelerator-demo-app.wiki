@@ -31,7 +31,7 @@ Deployment is possible using docker compose, this will containerize and build th
 
 The command is: docker compose up
 
-###Further information 
+### Further information 
 ![Project Architecture](https://github.com/amosproj/amos2024ss01-xcelerator-demo-app/blob/develop/Documentation/images/build-detail.png)
 
 
