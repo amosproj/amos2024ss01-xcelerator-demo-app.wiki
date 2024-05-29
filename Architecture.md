@@ -12,6 +12,9 @@ Table of contents:
    - [Nest JS](#nest-js)
       - [What is Nest JS?](#what-is-nest-js)
       - [Why Nest JS?](#why-nest-js)
+   - [PostgreSQL](#postgresql)
+      - [What is PostgreSQL?](#what-is-postgresql)
+      - [Why PostgreSQL?](#why-postgresql)
    - [Angular](#angular)
       - [What is Angular?](#what-is-angular)
       - [Why Angular?](#why-angular)
@@ -64,6 +67,15 @@ NestJS offers support for multiple packages for integration with various databas
 Nest JS has its own CLI-Tool and comes preconfigured with a Testing framework. Nest also makes use of annotations similar to Java, which keeps the code more organized and readable. Nest JS is built with modularity in mind, allowing developers to organize code into reusable modules. This approach enhances scalability by enabling the application to grow and evolve without becoming unwieldy or difficult to maintain. In addition, Nest JS is built on top of TypeScript, a statically typed superset of JavaScript. TypeScript provides robust type checking and compile-time error detection, leading to more reliable and maintainable code.  
 
 When choosing the framework for our project, Nest JS's resemblance to Angular and its cohesive structure resonated strongly with most team members. Being written in TypeScript was an additional welcoming aspect for most of the team, as it makes the development more consistent and may also reduce the learning curve for less experienced developers. Furthermore, most of the team members welcomed the framework being in TypeScript as it keeps the overall project more consistent.  
+
+### PostgreSQL
+
+#### What is PostgreSQL?
+PostgreSQL is a powerful, open-source relational database management system (RDBMS) known for its robustness, extensibility, and compliance with SQL standards. It supports a wide range of data types and advanced features like complex queries, foreign keys, triggers, views, and transactional integrity. Developed by a global community of developers, PostgreSQL has been continuously improved for over 30 years, making it a reliable choice for both small and large-scale applications.
+
+#### Why PostgreSQL?
+Choosing PostgreSQL offers numerous advantages. It provides exceptional performance and scalability, handling large volumes of data and concurrent users efficiently. Its extensibility allows users to define custom functions and data types, enhancing flexibility. PostgreSQL's strong focus on data integrity and security ensures reliable data storage and management. Additionally, its active community and extensive documentation make it easier for developers to get support and find solutions, solidifying PostgreSQL as a top choice for many enterprises and developers.
+
 
 ### Angular
 
