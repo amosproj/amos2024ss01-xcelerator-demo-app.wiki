@@ -57,4 +57,27 @@ Example: ```feat/xd-14```
 ### Further information
 For further information, please read the <a href="https://www.conventionalcommits.org/en/v1.0.0/">Conventional Commits Specification</a> and [Angular guidelines](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)
 
-# TypeScript
+
+# Angular
+The front end is build using Angular. Angular, which is developed by Google, is an open source leading front-end framework known for its robustness and scalability.
+This project is being build with Angular 17. 
+[Angular Documentation](https://angular.dev/)
+
+### Siemens iX
+Siemens iX a component library made and maintained by Siemens. It is recommended to use these components as they ensure that the Frontend follows the Siemens corporate design. For Documentation, see: 
+[Siemens iX Documentation](https://ix.siemens.io/docs/getting-started/)
+
+# NestJS
+The backend is being build using Nest JS, which is open source and builds upon NodeJS.
+For the Documentation, see:
+[NestJS Documentation](https://docs.nestjs.com/)
+
+# PostgreSQL
+Is an open source relational database management system. Furthermore, the feature rich functionality makes it valuable.
+For the Documentation, see:
+[PostgreSQL Documentation](https://www.postgresql.org/docs/)
+
+# ESlint
+ESlint is used to manage the written code and enforce coding conventions to prevent errors and keep the individual contributions to the project in line.
+For the Documentation, see:
+[ESlint Documentation](https://eslint.org/docs/latest/)
