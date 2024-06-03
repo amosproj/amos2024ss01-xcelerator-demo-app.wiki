@@ -32,7 +32,7 @@ Signed-off-by: Random J Developer <random@developer.example.org>
 
 If you're using the command line, you can add additional "-m" options, in order to create a space between header, body and footer:
 ```console
-$ git commit -m "refactor(backend): Refactored main.go and documented code" -m "The logic in the Controller was improved via the Command Design Pattern " -m "#1, #2, #3" --signoff
+$ git commit -m "refactor(backend): refactored main.go and documented code" -m "The logic in the Controller was improved via the Command Design Pattern " -m "#1, #2, #3" --signoff
 ```
 
 ### Commit Types
