@@ -168,6 +168,11 @@ After that you can run the actual seed script:
 npx ts-node prisma/seed.ts
 ```
 
+To regenerate your prisma schema, run:
+```
+npx prisma generate
+```
+
 ### Inspecting the database 🕵️‍♂️
 
 If you want to inspect the database, you can use Prisma Studio. You can start it with the following command:
