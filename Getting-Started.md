@@ -20,7 +20,14 @@ Please make sure that [Node.js](https://nodejs.org/) (version >= 16) is installe
 
 # General
 
+### pnpm
+If you have not installed pnpm, you can install it globally:
+```
+npm install -g pnpm
+```
+
 ### Dependencies
+
 To install the dependencies, run:
 ```
 pnpm install
