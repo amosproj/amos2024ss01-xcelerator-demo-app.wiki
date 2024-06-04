@@ -9,6 +9,12 @@ npm i -g nx
 
 We also recommend installing the [NX-Console Extension](https://nx.dev/getting-started/editor-setup). It allows you to easily navigate through all the commands in our project so you don't have to memorize all the commands or search through the docs. 
 
+### pnpm
+Make sure you have installed pnpm:
+```
+npm install -g pnpm
+```
+
 ### Backend
 If you want to send HTTP-Requests, we recommend using tools such as [Postman](https://www.postman.com/) or [Thunder Client](https://www.thunderclient.com/)
 
@@ -18,13 +24,7 @@ Make sure, you have set up the [Environment Variables](https://github.com/amospr
 
 Please make sure that [Node.js](https://nodejs.org/) (version >= 16) is installed on your operating system.
 
-# General
-
-### pnpm
-If you have not installed pnpm, you can install it globally:
-```
-npm install -g pnpm
-```
+# General Commands
 
 ### Dependencies
 
