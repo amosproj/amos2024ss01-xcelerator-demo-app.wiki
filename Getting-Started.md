@@ -142,6 +142,8 @@ nx run backend:build
 ```
 
 ### Serve
+This will only work if the .env file is complete and in the correct location,
+for more information read the section: [.env file](#.env-file).
 To build and execute the backend application, run
 ```
 nx run backend:serve
@@ -164,27 +166,32 @@ nx run backend:test
 ```
 
 ### Seeding the database 🌱
+This will only work if the .env file is complete and in the correct location,
+for more information, read the section: [.env file](#.env-file),
+the database will also require docker for more information see [Docker](#Docker)
 
 If you want to seed the database with some initial data, you have to first generate the migrations:
 ```
-npx prisma migrate dev
+pnpm prisma migrate dev
 ```
+This migrates the database, but does not fill it with data.
 
 After that you can run the actual seed script: 
 ```
-npx ts-node prisma/seed.ts
+pnpm ts-node prisma/seed.ts
 ```
+This is actually fill the empty database with the data from the .json files in the demo_data directory
 
 To regenerate your prisma schema, run:
 ```
-npx prisma generate
+pnpm prisma generate
 ```
 
 ### Inspecting the database 🕵️‍♂️
 
 If you want to inspect the database, you can use Prisma Studio. You can start it with the following command:
 
-```sh
+```
 pnpx prisma studio
 ```
 
@@ -194,3 +201,34 @@ You can view a graph of the tasks in the workspace:
 ```
 nx graph
 ``` 
+
+# .env file
+
+This section contains a current version of the .env file, as it is ignored by git.
+The .env file needs to be copied into the root directory called: amos2024ss01-xcelerator-demo-app,
+otherwise, the backend will not build.
+
+Current environment contents:
+```
+APP_PORT=3000
+APP_HOST=localhost
+APP_NAME=MyApp
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_USER=amos
+POSTGRES_PASSWORD=amos
+POSTGRES_DB=amos
+BACKEND_PORT=3333
+BACKEND_HOST=localhost
+BACKEND_NAME=MyApp
+DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}:${POSTGRES_PORT}/${POSTGRES_DB}
+XD_API_URL=http://${BACKEND_HOST}:${BACKEND_PORT}
+```
+
+# Docker :whale:
+Prerequisites:
+Install Docker and Docker Compose on your local machine, they are not the same,
+this step will vary for every operating system.
+
+For Windows users, you must have Docker Desktop running before 
+being able to run any docker commands. Otherwise, an error will occur. 
