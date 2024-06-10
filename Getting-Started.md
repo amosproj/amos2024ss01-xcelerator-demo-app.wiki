@@ -187,6 +187,9 @@ To regenerate your prisma schema, run:
 pnpm prisma generate
 ```
 
+Before rerunning the commands e.g for a new branch, you need to delete the created Docker container **and** 
+the created volume in Docker Desktop.
+
 ### Inspecting the database 🕵️‍♂️
 
 If you want to inspect the database, you can use Prisma Studio. You can start it with the following command:
