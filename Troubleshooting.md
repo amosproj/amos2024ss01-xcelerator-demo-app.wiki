@@ -1,4 +1,3 @@
-# Troubleshooting
 This page contains the information on the most common issues found while working on the Project.
 The first step is to run the following command to ensure all the dependencies are loaded:
 ```
