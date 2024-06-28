@@ -8,9 +8,9 @@ following list of code snippets.
 <br/>
 
 ### List of already checked input fields
-Login Page: Username and Password
-Create Case: Title and Description
-Case Details: Title and Description
+Login Page: Username and Password \
+Create Case: Title and Description \
+Case Details: Title and Description 
 
 <br/><br/>
 
