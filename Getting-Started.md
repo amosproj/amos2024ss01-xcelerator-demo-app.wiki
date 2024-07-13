@@ -1,7 +1,7 @@
 # Prerequestries
 
 ### NX
-Make sure you have NX installed globally. Otherwise you will always have to use ```npx nx``` to execute commands in the workspace.
+Make sure you have NX installed globally. Otherwise, you will always have to use ```npx nx``` to execute commands in the workspace.
 
 ```
 npm i -g nx
@@ -228,7 +228,7 @@ DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}:$
 XD_API_URL=http://${BACKEND_HOST}:${BACKEND_PORT}
 ```
 
-# Docker :whale:
+# Docker 🐳
 Prerequisites:
 Install Docker and Docker Compose on your local machine, they are not the same,
 this step will vary for every operating system.
