@@ -1,3 +1,33 @@
+# Table of Contents
+- [Prerequisites](#prerequisites)
+  - [NX](#nx)
+  - [pnpm](#pnpm)
+  - [Backend](#backend)
+  - [Other](#other)
+- [General Commands](#general-commands)
+  - [Dependencies](#dependencies)
+  - [Prettier](#prettier)
+- [Running tasks](#running-tasks)
+- [Frontend](#frontend)
+  - [Development Server](#development-server)
+  - [Static Code Analysis](#static-code-analysis)
+  - [Build](#build)
+  - [Test](#test)
+  - [Serve](#serve)
+  - [extract-i18n](#extract-i18n)
+- [Backend](#backend-1)
+  - [Static Code Analysis](#static-code-analysis-1)
+  - [Build](#build-1)
+  - [Serve](#serve-1)
+  - [Preview](#preview)
+  - [Serve-Static](#serve-static)
+  - [Test](#test-1)
+  - [Seeding the database 🌱](#seeding-the-database-)
+  - [Inspecting the database 🕵️‍♂️](#inspecting-the-database-)
+- [Project Graph](#project-graph)
+- [.env file](#env-file)
+- [Docker 🐳](#docker-)
+
 # Prerequestries
 
 ### NX
@@ -46,7 +76,7 @@ Should it still fail (probably because of windows), try changing the following l
 ```
 
 ### Prettier
-To format all files in the current directory and its subdirectory , run
+To format all files in the current directory and its subdirectory, run
 
 ```
 npx prettier . --write
@@ -143,7 +173,7 @@ nx run backend:build
 
 ### Serve
 This will only work if the .env file is complete and in the correct location,
-for more information read the section: [.env file](#.env-file).
+for more information read the section: [.env file](#env-file).
 To build and execute the backend application, run
 ```
 nx run backend:serve
@@ -167,8 +197,8 @@ nx run backend:test
 
 ### Seeding the database 🌱
 This will only work if the .env file is complete and in the correct location,
-for more information, read the section: [.env file](#.env-file),
-the database will also require docker for more information see [Docker](#Docker)
+for more information, read the section: [.env file](#env-file)
+the database will also require docker for more information see [Docker](#docker-).
 
 If you want to seed the database with some initial data, you have to first generate the migrations:
 ```
