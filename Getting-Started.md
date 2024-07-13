@@ -1,3 +1,6 @@
+# Introduction
+Welcome to the project wiki! This document provides detailed instructions on setting up and running the project, including prerequisites, general commands, running tasks, and more. Follow these steps to get started and use the project efficiently.
+
 # Table of Contents
 - [Prerequisites](#prerequisites)
   - [NX](#nx)
@@ -37,7 +40,7 @@ Make sure you have NX installed globally. Otherwise, you will always have to use
 npm i -g nx
 ```
 
-We also recommend installing the [NX-Console Extension](https://nx.dev/getting-started/editor-setup). It allows you to easily navigate through all the commands in our project so you don't have to memorize all the commands or search through the docs. 
+We also recommend installing the [NX-Console Extension](https://nx.dev/getting-started/editor-setup). It allows you to easily navigate through all the commands in our project, so you don't have to memorize all the commands or search through the docs. 
 
 ### pnpm
 Make sure you have installed pnpm:
