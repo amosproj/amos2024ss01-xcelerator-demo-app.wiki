@@ -34,9 +34,6 @@ The facilities overview shows all the facilities, which available. This page can
 
 In the screenshot, we can see the card view and the information displayed for every facility. These include name, number of issue attributed to the pump and the location. The individual cards can be clicked to show more information. The page also allows the user to click the refresh button to reload all the facilities of change. The user is also able to filter the facilities for the ones which have issues. This is done to provide the user with a shortcut to gain quicker access to the necessary information.  
 
-![facilitiesDBView.png](https://github.com/amosproj/amos2024ss01-xcelerator-demo-app/blob/develop/Documentation/images/screenshots04.06/facilitiesDBView.png) 
-
-Shows the different facilities in the list view mentioned earlier, and the advantage when assessing multiple facilities. Every list item is as clickable as the different cards of the cards view.
 
 ### Data
 The User is able to show the individual data of a given pump, this includes the temperature and flow rate. The page also displays the information about how ecological the facility is. It furthermore enables the user to unlock the facility, e.g. for a technician or facility manager. In addition, it is possible to create a new case for the selected facility in this details page. This link redirects the user to the "Create Cases" page. For more information, see the corresponding section.  
